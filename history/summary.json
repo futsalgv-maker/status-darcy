@@ -5,17 +5,20 @@
     "icon": "https://icons.duckduckgo.com/ip3/athtkajuzvgkpbzgnoiu.supabase.co.ico",
     "slug": "portal-darcy-banco-de-dados",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 1654,
-    "timeDay": 1131,
-    "timeWeek": 1672,
-    "timeMonth": 1766,
-    "timeYear": 1654,
-    "dailyMinutesDown": {}
+    "uptime": "99.79%",
+    "uptimeDay": "75.43%",
+    "uptimeWeek": "96.49%",
+    "uptimeMonth": "99.19%",
+    "uptimeYear": "99.79%",
+    "time": 1642,
+    "timeDay": 63,
+    "timeWeek": 1493,
+    "timeMonth": 1649,
+    "timeYear": 1642,
+    "dailyMinutesDown": {
+      "2026-12-19": 349,
+      "2026-12-18": 4
+    }
   },
   {
     "name": "Portal Darcy — site",
@@ -28,11 +31,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.89%",
-    "time": 1141,
-    "timeDay": 1097,
-    "timeWeek": 975,
-    "timeMonth": 927,
-    "timeYear": 1141,
+    "time": 1138,
+    "timeDay": 843,
+    "timeWeek": 958,
+    "timeMonth": 930,
+    "timeYear": 1138,
     "dailyMinutesDown": {
       "2026-09-14": 192
     }
